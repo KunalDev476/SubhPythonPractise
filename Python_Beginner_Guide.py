@@ -609,6 +609,8 @@ print(result2)   # Output: 105  (string joining, not math!)
 # Write your solution BELOW each problem.
 # Use only the concepts taught in this file.
 # No solutions are provided — think it through!
+# Create a python file ouutside of this project folder for each solution like Exercise1Sol.py for first exercise and so on 
+# where you will wirte solution for each problem 
 
 # --------------------------------------------------
 # EXERCISE 1: Your Personal Introduction Card
